@@ -1,0 +1,13 @@
+{
+  "display_name": "RP Phone",
+  "loading_order": 10,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "RPPhone",
+  "version": "1.1.0",
+  "homePage": "",
+  "auto_update": false
+}
